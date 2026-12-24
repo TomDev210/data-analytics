@@ -15,6 +15,8 @@ where loan_status = 'Approved';
 select loan_status , count(*) as count_loan 
 from loan group by loan_status;
 
+
+
 -- List customers who applied for loans but got rejected
 select c.customer_id, c.name, l.loan_amount
 from customers c join loan l on c.customer_id = l.customer_id

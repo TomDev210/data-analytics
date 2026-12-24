@@ -1,0 +1,22 @@
+dataset,check_name,total_records,failed_records,status,quality_score
+customers,Missing Values,800,0,PASS,100.0
+loans,Missing Values,800,0,PASS,100.0
+payments,Missing Values,800,0,PASS,100.0
+customers,Exact Duplicate Records,800,0,PASS,100.0
+loans,Exact Duplicate Records,800,0,PASS,100.0
+payments,Exact Duplicate Records,800,0,PASS,100.0
+customers,Duplicate Primary Keys,800,0,PASS,100.0
+loans,Duplicate Primary Keys,800,0,PASS,100.0
+payments,Duplicate Primary Keys,800,0,PASS,100.0
+loans,Customer Foreign Key Validation,800,0,PASS,100.0
+payments,Loan Foreign Key Validation,800,0,PASS,100.0
+customers,Numeric Validation: age,800,0,PASS,100.0
+customers,Numeric Validation: income,800,0,PASS,100.0
+loans,Numeric Validation: loan_amount,800,0,PASS,100.0
+loans,Numeric Validation: interest_rate,800,0,PASS,100.0
+loans,Numeric Validation: tenure_months,800,0,PASS,100.0
+payments,Numeric Validation: amount_paid,800,0,PASS,100.0
+payments,Numeric Validation: late_payment_flag,800,0,PASS,100.0
+loans,Date Validation: disbursed_date,800,0,PASS,100.0
+payments,Date Validation: payment_date,800,0,PASS,100.0
+loans,Loan Status Validation,800,0,PASS,100.0
